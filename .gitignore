@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+venv/
+env/
+*.h5
+*.pkl
+data/*.csv
+!data/sample_tweets.csv
+.env
+credentials.py

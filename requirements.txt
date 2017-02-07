@@ -1,0 +1,6 @@
+keras==1.2.2
+tensorflow==1.0.0
+tweepy==3.5.0
+pandas==0.19.2
+matplotlib==2.0.0
+numpy==1.12.0
