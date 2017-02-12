@@ -2,8 +2,9 @@
 """
 Save-IT Crypto Vocabulary Guide and Preprocessor.
 
-Standard NLP models have no idea what "HODL" or "rekt" means.
-This preprocessor maps crypto slang to semantic tokens.
+Standard NLP models (Word2Vec, GloVe) have no idea what
+"HODL" or "rekt" means. This preprocessor maps crypto slang
+to semantic tokens that the LSTM can actually learn from.
 """
 
 CRYPTO_SLANG = {
@@ -18,8 +19,17 @@ CRYPTO_SLANG = {
     "fud": "negative_propaganda",
     "fomo": "fear_of_missing_opportunity",
     "bagholder": "holding_crashed_asset",
+    "bagholders": "holding_crashed_assets",
     "lambo": "extreme_wealth_signal",
+    "lambos": "extreme_wealth_signal",
     "pump and dump": "market_manipulation_scheme",
+    "diamond hands": "hold_long_term_strong",
+    "paper hands": "sell_at_first_loss",
+    "ath": "all_time_high_price",
+    "btfd": "buy_the_price_dip",
+    "buy the dip": "buy_the_price_dip",
+    "shilling": "promoting_for_profit",
+    "rug pull": "exit_scam",
 }
 
 
