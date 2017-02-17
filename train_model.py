@@ -49,7 +49,7 @@ def train():
 
     model = Sequential()
     model.add(Embedding(MAX_WORDS, EMBEDDING_DIM, input_length=MAX_LEN))
-    model.add(LSTM(LSTM_UNITS))
+    model.add(LSTM(LSTM_UNITS, dropout_W=0.2, dropout_U=0.2))
     model.add(Dense(1, activation="sigmoid"))
 
     model.compile(loss="binary_crossentropy", optimizer="adam", metrics=["accuracy"])
