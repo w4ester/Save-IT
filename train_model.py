@@ -12,7 +12,7 @@ from vocab_guide import preprocess
 
 try:
     from keras.models import Sequential
-    from keras.layers import Embedding, LSTM, Dense
+    from keras.layers import Embedding, LSTM, Dense, Dropout
     from keras.preprocessing.text import Tokenizer
     from keras.preprocessing.sequence import pad_sequences
 except ImportError:
@@ -50,7 +50,7 @@ def train():
     model = Sequential()
     model.add(Embedding(MAX_WORDS, EMBEDDING_DIM, input_length=MAX_LEN))
     model.add(LSTM(LSTM_UNITS, dropout_W=0.2, dropout_U=0.2))
-    model.add(Dense(1, activation="sigmoid"))
+    model.add(Dropout(0.5))    model.add(Dense(1, activation="sigmoid"))
 
     model.compile(loss="binary_crossentropy", optimizer="adam", metrics=["accuracy"])
     model.summary()
