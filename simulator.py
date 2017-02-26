@@ -16,6 +16,7 @@ class TradingSimulator:
         self.position = 0.0
         self.trade_count = 0
         self.total_fees_paid = 0.0
+        self.history = []
 
     def buy(self, amount):
         if amount > self.balance:
