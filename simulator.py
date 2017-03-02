@@ -109,7 +109,7 @@ class TradingSimulator:
         print("  " + "-" * 35)
 
         if self.total_fees_paid > abs(profit):
-            print("  ** You paid more in fees than you earned. **")
+            print("  ** Your fees are bigger than your profit. **")
             print("  ** This is why day trading usually loses money. **")
         print()
 
